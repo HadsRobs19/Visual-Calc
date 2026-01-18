@@ -1,0 +1,3 @@
+/Users/hadsthehuman/Downloads/Visual Calc/build/CMakeFiles/imgui_app.dir
+/Users/hadsthehuman/Downloads/Visual Calc/build/CMakeFiles/edit_cache.dir
+/Users/hadsthehuman/Downloads/Visual Calc/build/CMakeFiles/rebuild_cache.dir
